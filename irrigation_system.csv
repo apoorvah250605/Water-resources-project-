@@ -1,0 +1,301 @@
+﻿Row,SoilMoisture,Temperature,Humidity,Rainfall,CropType,Irrigation
+1,51,38,72,15,Rice,Not Required
+2,14,24,85,87,Cotton,Not Required
+3,47,33,62,29,Wheat,Not Required
+4,39,37,48,12,Rice,Not Required
+5,30,32,63,46,Maize,Not Required
+6,25,34,89,17,Sugarcane,Required
+7,21,27,55,11,Wheat,Required
+8,44,36,59,63,Cotton,Not Required
+9,56,25,82,91,Maize,Not Required
+10,13,29,77,14,Wheat,Required
+11,27,26,80,8,Rice,Required
+12,59,39,67,71,Sugarcane,Not Required
+13,42,35,53,28,Maize,Not Required
+14,36,21,84,43,Rice,Not Required
+15,23,31,65,6,Wheat,Required
+16,52,33,58,51,Cotton,Not Required
+17,19,28,69,10,Sugarcane,Required
+18,11,24,71,5,Wheat,Required
+19,33,30,60,48,Rice,Not Required
+20,41,22,73,32,Cotton,Not Required
+21,16,25,55,13,Maize,Required
+22,49,36,68,47,Wheat,Not Required
+23,28,29,63,9,Sugarcane,Required
+24,34,27,74,22,Cotton,Not Required
+25,12,21,70,7,Rice,Required
+26,46,37,59,44,Wheat,Not Required
+27,55,32,61,66,Maize,Not Required
+28,17,26,79,19,Cotton,Required
+29,15,28,64,16,Sugarcane,Required
+30,58,39,81,78,Rice,Not Required
+31,22,23,75,18,Maize,Required
+32,48,35,53,36,Wheat,Not Required
+33,29,31,69,11,Cotton,Required
+34,20,24,72,15,Rice,Required
+35,43,38,62,40,Wheat,Not Required
+36,31,30,54,21,Maize,Not Required
+37,26,27,76,13,Sugarcane,Required
+38,50,33,57,55,Rice,Not Required
+39,18,25,68,9,Wheat,Required
+40,35,29,71,26,Cotton,Not Required
+41,24,28,63,12,Rice,Required
+42,57,34,80,70,Maize,Not Required
+43,32,37,66,30,Sugarcane,Not Required
+44,40,23,58,17,Cotton,Not Required
+45,54,36,77,88,Rice,Not Required
+46,37,22,74,14,Maize,Not Required
+47,45,31,65,34,Wheat,Not Required
+48,19,27,60,10,Rice,Required
+49,53,35,72,58,Cotton,Not Required
+50,28,26,68,8,Sugarcane,Required
+51,12,24,64,6,Wheat,Required
+52,41,30,75,33,Maize,Not Required
+53,23,25,59,13,Rice,Required
+54,46,37,71,42,Cotton,Not Required
+55,19,21,70,11,Wheat,Required
+56,39,34,78,60,Rice,Not Required
+57,27,26,66,16,Sugarcane,Required
+58,54,32,62,72,Cotton,Not Required
+59,17,28,74,15,Wheat,Required
+60,48,33,69,40,Maize,Not Required
+61,22,29,63,10,Rice,Required
+62,57,35,79,81,Sugarcane,Not Required
+63,31,30,55,25,Cotton,Not Required
+64,20,23,68,9,Wheat,Required
+65,44,38,72,48,Rice,Not Required
+66,26,24,61,14,Maize,Required
+67,49,36,77,52,Cotton,Not Required
+68,15,25,70,8,Sugarcane,Required
+69,38,31,65,29,Wheat,Not Required
+70,29,27,60,12,Rice,Required
+71,53,34,71,66,Cotton,Not Required
+72,18,22,72,7,Maize,Required
+73,42,37,67,39,Wheat,Not Required
+74,24,26,64,11,Rice,Required
+75,55,33,75,70,Sugarcane,Not Required
+76,32,28,73,20,Cotton,Not Required
+77,13,21,62,9,Rice,Required
+78,47,39,68,41,Wheat,Not Required
+79,21,23,66,10,Maize,Required
+80,50,35,74,59,Cotton,Not Required
+81,16,25,61,8,Rice,Required
+82,45,32,76,44,Wheat,Not Required
+83,28,30,69,14,Sugarcane,Required
+84,56,34,78,75,Cotton,Not Required
+85,19,24,63,12,Rice,Required
+86,41,36,71,37,Maize,Not Required
+87,23,26,72,9,Wheat,Required
+88,52,31,70,61,Cotton,Not Required
+89,20,22,64,11,Rice,Required
+90,37,38,75,46,Wheat,Not Required
+91,25,27,68,13,Sugarcane,Required
+92,54,33,77,80,Cotton,Not Required
+93,18,29,66,7,Rice,Required
+94,43,35,74,34,Wheat,Not Required
+95,27,30,62,18,Maize,Required
+96,49,37,71,58,Cotton,Not Required
+97,14,23,65,9,Rice,Required
+98,39,31,73,36,Sugarcane,Not Required
+99,22,25,69,10,Wheat,Required
+100,55,34,78,73,Rice,Not Required
+101,24,26,67,12,Wheat,Required
+102,48,33,75,55,Maize,Not Required
+103,28,27,64,15,Rice,Required
+104,50,36,72,60,Cotton,Not Required
+105,21,25,69,11,Wheat,Required
+106,46,34,77,62,Rice,Not Required
+107,30,28,66,18,Sugarcane,Required
+108,52,32,70,65,Cotton,Not Required
+109,19,24,68,10,Wheat,Required
+110,49,35,73,58,Maize,Not Required
+111,25,27,65,13,Rice,Required
+112,54,36,78,70,Sugarcane,Not Required
+113,32,31,67,21,Cotton,Not Required
+114,20,26,63,12,Wheat,Required
+115,47,38,74,50,Rice,Not Required
+116,27,25,61,14,Maize,Required
+117,51,37,76,63,Cotton,Not Required
+118,17,24,70,9,Sugarcane,Required
+119,40,32,65,33,Wheat,Not Required
+120,29,27,62,12,Rice,Required
+121,53,34,71,68,Cotton,Not Required
+122,18,23,72,8,Maize,Required
+123,45,37,67,40,Wheat,Not Required
+124,26,28,64,14,Rice,Required
+125,55,33,75,72,Sugarcane,Not Required
+126,33,29,73,20,Cotton,Not Required
+127,16,22,62,9,Rice,Required
+128,48,39,69,42,Wheat,Not Required
+129,22,24,66,11,Maize,Required
+130,50,35,74,60,Cotton,Not Required
+131,18,25,61,8,Rice,Required
+132,46,32,76,45,Wheat,Not Required
+133,28,30,69,15,Sugarcane,Required
+134,54,34,78,75,Cotton,Not Required
+135,20,24,63,12,Rice,Required
+136,42,36,71,38,Maize,Not Required
+137,24,26,72,10,Wheat,Required
+138,51,31,70,64,Cotton,Not Required
+139,19,23,64,11,Rice,Required
+140,38,38,75,46,Wheat,Not Required
+141,25,27,68,13,Sugarcane,Required
+142,53,33,77,80,Cotton,Not Required
+143,17,29,66,7,Rice,Required
+144,44,35,74,34,Wheat,Not Required
+145,27,30,62,18,Maize,Required
+146,50,37,71,58,Cotton,Not Required
+147,15,23,65,9,Rice,Required
+148,39,31,73,36,Sugarcane,Not Required
+149,21,25,69,10,Wheat,Required
+150,55,34,78,73,Rice,Not Required
+151,23,26,67,13,Wheat,Required
+152,47,33,75,56,Maize,Not Required
+153,29,27,64,16,Rice,Required
+154,51,36,72,61,Cotton,Not Required
+155,20,25,69,12,Wheat,Required
+156,45,34,77,63,Rice,Not Required
+157,31,28,66,19,Sugarcane,Required
+158,53,32,70,66,Cotton,Not Required
+159,18,24,68,11,Wheat,Required
+160,50,35,73,59,Maize,Not Required
+161,26,27,65,14,Rice,Required
+162,54,36,78,71,Sugarcane,Not Required
+163,33,31,67,22,Cotton,Not Required
+164,21,26,63,13,Wheat,Required
+165,46,38,74,51,Rice,Not Required
+166,28,25,61,15,Maize,Required
+167,52,37,76,64,Cotton,Not Required
+168,17,24,70,10,Sugarcane,Required
+169,41,32,65,34,Wheat,Not Required
+170,30,27,62,13,Rice,Required
+171,55,34,71,69,Cotton,Not Required
+172,19,23,72,9,Maize,Required
+173,44,37,67,41,Wheat,Not Required
+174,27,28,64,15,Rice,Required
+175,56,33,75,73,Sugarcane,Not Required
+176,34,29,73,21,Cotton,Not Required
+177,16,22,62,10,Rice,Required
+178,49,39,69,43,Wheat,Not Required
+179,22,24,66,12,Maize,Required
+180,51,35,74,61,Cotton,Not Required
+181,18,25,61,9,Rice,Required
+182,47,32,76,46,Wheat,Not Required
+183,29,30,69,16,Sugarcane,Required
+184,55,34,78,76,Cotton,Not Required
+185,20,24,63,13,Rice,Required
+186,43,36,71,39,Maize,Not Required
+187,25,26,72,11,Wheat,Required
+188,52,31,70,65,Cotton,Not Required
+189,19,23,64,12,Rice,Required
+190,39,38,75,47,Wheat,Not Required
+191,26,27,68,14,Sugarcane,Required
+192,54,33,77,81,Cotton,Not Required
+193,17,29,66,8,Rice,Required
+194,45,35,74,35,Wheat,Not Required
+195,28,30,62,19,Maize,Required
+196,50,37,71,59,Cotton,Not Required
+197,15,23,65,10,Rice,Required
+198,42,31,73,37,Sugarcane,Not Required
+199,22,25,69,11,Wheat,Required
+200,56,34,78,74,Rice,Not Required
+201,24,26,67,14,Wheat,Required
+202,48,33,75,57,Maize,Not Required
+203,28,27,64,17,Rice,Required
+204,50,36,72,62,Cotton,Not Required
+205,21,25,69,13,Wheat,Required
+206,46,34,77,64,Rice,Not Required
+207,30,28,66,20,Sugarcane,Required
+208,52,32,70,67,Cotton,Not Required
+209,19,24,68,12,Wheat,Required
+210,49,35,73,60,Maize,Not Required
+211,25,27,65,15,Rice,Required
+212,54,36,78,72,Sugarcane,Not Required
+213,32,31,67,23,Cotton,Not Required
+214,20,26,63,14,Wheat,Required
+215,47,38,74,52,Rice,Not Required
+216,28,25,61,16,Maize,Required
+217,51,37,76,65,Cotton,Not Required
+218,17,24,70,11,Sugarcane,Required
+219,40,32,65,35,Wheat,Not Required
+220,29,27,62,14,Rice,Required
+221,55,34,71,70,Cotton,Not Required
+222,19,23,72,10,Maize,Required
+223,44,37,67,42,Wheat,Not Required
+224,27,28,64,16,Rice,Required
+225,56,33,75,74,Sugarcane,Not Required
+226,34,29,73,22,Cotton,Not Required
+227,16,22,62,11,Rice,Required
+228,49,39,69,44,Wheat,Not Required
+229,22,24,66,13,Maize,Required
+230,51,35,74,62,Cotton,Not Required
+231,18,25,61,10,Rice,Required
+232,47,32,76,47,Wheat,Not Required
+233,29,30,69,17,Sugarcane,Required
+234,55,34,78,77,Cotton,Not Required
+235,20,24,63,14,Rice,Required
+236,43,36,71,40,Maize,Not Required
+237,25,26,72,12,Wheat,Required
+238,52,31,70,66,Cotton,Not Required
+239,19,23,64,13,Rice,Required
+240,39,38,75,48,Wheat,Not Required
+241,26,27,68,15,Sugarcane,Required
+242,54,33,77,82,Cotton,Not Required
+243,17,29,66,9,Rice,Required
+244,45,35,74,36,Wheat,Not Required
+245,28,30,62,20,Maize,Required
+246,50,37,71,60,Cotton,Not Required
+247,15,23,65,11,Rice,Required
+248,42,31,73,38,Sugarcane,Not Required
+249,22,25,69,12,Wheat,Required
+250,56,34,78,75,Rice,Not Required
+251,23,26,67,15,Wheat,Required
+252,48,33,75,58,Maize,Not Required
+253,28,27,64,18,Rice,Required
+254,50,36,72,63,Cotton,Not Required
+255,21,25,69,14,Wheat,Required
+256,46,34,77,65,Rice,Not Required
+257,30,28,66,21,Sugarcane,Required
+258,52,32,70,68,Cotton,Not Required
+259,19,24,68,13,Wheat,Required
+260,49,35,73,61,Maize,Not Required
+261,25,27,65,16,Rice,Required
+262,54,36,78,73,Sugarcane,Not Required
+263,32,31,67,24,Cotton,Not Required
+264,20,26,63,15,Wheat,Required
+265,47,38,74,53,Rice,Not Required
+266,28,25,61,17,Maize,Required
+267,51,37,76,66,Cotton,Not Required
+268,17,24,70,12,Sugarcane,Required
+269,41,32,65,36,Wheat,Not Required
+270,30,27,62,15,Rice,Required
+271,55,34,71,71,Cotton,Not Required
+272,19,23,72,11,Maize,Required
+273,44,37,67,43,Wheat,Not Required
+274,27,28,64,17,Rice,Required
+275,56,33,75,75,Sugarcane,Not Required
+276,34,29,73,23,Cotton,Not Required
+277,16,22,62,12,Rice,Required
+278,49,39,69,45,Wheat,Not Required
+279,22,24,66,14,Maize,Required
+280,51,35,74,63,Cotton,Not Required
+281,18,25,61,11,Rice,Required
+282,47,32,76,48,Wheat,Not Required
+283,29,30,69,18,Sugarcane,Required
+284,55,34,78,78,Cotton,Not Required
+285,20,24,63,15,Rice,Required
+286,43,36,71,41,Maize,Not Required
+287,25,26,72,13,Wheat,Required
+288,52,31,70,67,Cotton,Not Required
+289,19,23,64,14,Rice,Required
+290,39,38,75,49,Wheat,Not Required
+291,26,27,68,16,Sugarcane,Required
+292,54,33,77,83,Cotton,Not Required
+293,17,29,66,10,Rice,Required
+294,45,35,74,37,Wheat,Not Required
+295,28,30,62,21,Maize,Required
+296,50,37,71,62,Cotton,Not Required
+297,15,23,65,12,Rice,Required
+298,42,31,73,39,Sugarcane,Not Required
+299,22,25,69,13,Wheat,Required
+300,56,34,78,76,Rice,Not Required
